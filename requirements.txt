@@ -1,0 +1,6 @@
+uvicorn
+python-dotenv
+langchain
+langchain-mistralai
+langchain-core
+streamlit
