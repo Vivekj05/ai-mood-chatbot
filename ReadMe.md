@@ -56,7 +56,7 @@ AI-Mood-Chatbot/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Mood-Chatbot.git
+git clone https://github.com/Vivekj05/ai-mood-chatbot.git
 
 cd AI-Mood-Chatbot
 ```
